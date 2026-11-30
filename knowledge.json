@@ -1,1 +1,122 @@
-
+{
+  "app_name": "SMART WALLET",
+  "tagline": "Official Commission Guide, Order Rules & 24/7 Community Support",
+  "register_url": "https://t.me/Elite_OwnerBot",
+  "owner_bot": "Elite_OwnerBot",
+  "app_support_bot": "smartwallet006",
+  "group_url": "https://t.me/Elite_OwnerBot",
+  "live_status": {
+    "mode": "normal",
+    "badge_text": "🟢 Smart Wallet Active — Support Extra Active Today",
+    "notice": "⚠️ SCAM ALERT: Smart Wallet kabhi bhi OTP, password ya app login nahi maangta! App/Order help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot use karein."
+  },
+  "quick_info": {
+    "min_order": "₹100",
+    "min_withdraw": "₹100",
+    "withdraw_time": "~10 Minutes",
+    "daily_cancel_limit": "Max 10 Cancels/Day"
+  },
+  "commission_slabs": [
+    { "range": "₹100 – ₹500", "rate": "3% + ₹8", "example": "₹100 par ₹11 extra = ₹111" },
+    { "range": "₹500 – ₹1,000", "rate": "3.5% + ₹8", "example": "Auto commission credit" },
+    { "range": "₹1,000 – ₹2,000", "rate": "4% + ₹8", "example": "Round figure withdraw fast" },
+    { "range": "₹2,000 – ₹3,000", "rate": "4.5% + ₹8", "example": "Higher margin per order" },
+    { "range": "₹5,000 – ₹10,000", "rate": "5% + ₹8", "example": "Pro earner slab" },
+    { "range": "₹10,000+", "rate": "6% + ₹8 (Max)", "example": "Maximum commission slab" }
+  ],
+  "supported_apps": [
+    "Mobikwik (Use 'Pay to Bank A/C' — Copy Bank A/C first, then IFSC)",
+    "Freecharge",
+    "PhonePe (Download Version)",
+    "Moneyview (No UPI Lite)",
+    "Paytm Business (No UPI Lite)"
+  ],
+  "golden_rules": [
+    "❌ Pocket UPI (Mobikwik) aur UPI Lite (Moneyview/Paytm) bilkul use na karein — Order Fail = Funds Lost!",
+    "✅ Order lene ke baad Bank A/C, IFSC aur Amount hamesha COPY-PASTE karein (haath se type na karein).",
+    "✅ Agar IFSC match na ho toh turant Order Cancel karein (din me max 10 cancel allowed hain).",
+    "✅ Jis UPI se order liya hai, EXACT usi UPI se Exact Amount 20 minutes ke andar pay karein.",
+    "✅ Pay karne ke baad 'Paid' par tap karein aur UPI ID ko 'Online' rakhein. Pay karne ke baad 'Cancel' button galti se bhi na dabayein!"
+  ],
+  "topics": [
+    {
+      "id": "boost_withdraw",
+      "title": "⚡ Boost Withdraw / Boost Sell",
+      "keywords": ["boost", "boost withdraw", "boost sell", "boosting"],
+      "site_answer": "Agar aapka withdrawal boosting par hai toh thoda wait karein aur Smart Wallet application ko open rakhein.",
+      "bot_replies": [
+        "Boosting wait bhai — apna Smart Wallet application open rakhna, process ho raha hai! ⏳",
+        "Boosting chal rahi hai dost, thoda wait karo aur application ko open hi rakhna!",
+        "Wait karo bhai, boosting wait hai — Smart Wallet app open rakho, jaldi clear ho jayega ✅"
+      ]
+    },
+    {
+      "id": "withdraw_guide",
+      "title": "💸 Fast Withdraw & Not Going In Progress Fix",
+      "keywords": ["withdraw", "withraw", "widraw", "widrw", "payout", "in progress", "nikal nahi", "paise nahi aaye", "round figure", "fast withdraw"],
+      "site_answer": "Withdraw usually ~10 mins me aa jata hai. Jitni zyada UPI linked hongi utna fast hoga. Round Figure me lagayein (1000-1020, 2000-2020, 3000-3020). Agar in progress na jaye toh: 1) Phone Restart karein, 2) Cache Clear karein, 3) SW ka Data Clear karein, 4) App open karke khula rakhein.",
+      "bot_replies": [
+        "Bhai Smart Wallet me withdraw ~10 min me aa jata hai! Fast withdraw ke liye hamesha Round Figure me lagao (jaise 1000-1020 ya 2000-2020) aur zyada UPI link rakho. Agar 'In Progress' na ja raha ho toh: Phone Restart karo -> SW ka Cache & Data Clear karo -> App dobara open karke khula rakho!",
+        "Withdraw atak raha hai toh ye try karo dost: pehle Phone Restart karo, phir Smart Wallet ka Cache aur Clear Data karke App open rakho. Aur haan, 1k-1020 ya 2k-2020 jaise Round Figure amount par withdraw sabse tez aata hai!",
+        "Tension mat lo! Min withdraw ₹100 hai aur ~10 min lagte hain. Agar progress me nahi ja raha toh SW app ka Clear Cache + Clear Data karke phone restart karo aur app open chhod do. Fir bhi problem aaye toh @smartwallet006 par check karwao!"
+      ]
+    },
+    {
+      "id": "order_pending",
+      "title": "⏳ Order Pending (6+ Minutes) & Payment Rules",
+      "keywords": ["order pending", "6 min", "locked order", "paid", "stuck", "order fail", "order nahi", "pocket upi", "upi lite", "ifsc", "cancel order"],
+      "site_answer": "Agar payment ke 6 minute baad bhi order pending hai: 1) 'Locked Order' (yellow button) par tap karein, 2) Phir se 'Paid' par tap karein, 3) Payment wali UPI ID ko 'Online' rakhein. Pay karne ke baad Cancel bilkul na dabayein!",
+      "bot_replies": [
+        "Bhai agar payment kiye 6 minute ho gaye aur order pending hai, toh ghabrao mat: pehle Yellow 'Locked Order' button dabao -> phir dubara 'Paid' par tap karo -> aur apni UPI ID ko 'Online' rakho! (Galti se Cancel mat dabana). Na solve ho toh @smartwallet006 par proof bhej do.",
+        "6 min baad bhi order pending dikhe toh ye 3 step karo dost: 1) 'Locked Order' tap karo, 2) Phir 'Paid' dabao, 3) App aur UPI Online rakho. Iske baad bhi issue rahe toh @smartwallet006 par screenshot bhej dena!",
+        "Order pending me dubara payment bilkul mat karna bhai! Bas 'Locked Order' par tap karke phir se 'Paid' dabao aur UPI online rakho. Help ke liye official support @smartwallet006 par contact karo."
+      ]
+    },
+    {
+      "id": "id_freeze",
+      "title": "🔐 ID Frozen / Account Freeze Solution",
+      "keywords": ["id freeze", "id friz", "freezed", "frozen", "account freeze", "id block", "account block", "unfreeze", "suspend"],
+      "site_answer": "Agar aapki ID freeze ho gayi hai toh official support @smartwallet006 par apni ID aur Screenshot bhej kar exact message likhein: 'ID FREEZED PLEASE UNFREEZE'.",
+      "bot_replies": [
+        "Bhai agar ID freeze ho gayi hai toh tension mat lo! Seedha official support @smartwallet006 par jao, apni ID aur Image/Screenshot bhejo aur likho: 'ID FREEZED PLEASE UNFREEZE' ✅",
+        "ID freeze hone par group me detail mat daalna dost—direct @smartwallet006 par screenshot aur ID bhej kar likho 'ID FREEZED PLEASE UNFREEZE', support aaj extra active hai, check ho jayega!"
+      ]
+    },
+    {
+      "id": "lien_hold",
+      "title": "🏦 Bank Lien / Amount Hold Solution",
+      "keywords": ["lien", "lein", "bank hold", "amount hold", "on hold", "hold lag", "cyber hold", "acknowledgement", "acknowledge", "bank freeze"],
+      "site_answer": "Bank Lien ya Hold lagne par apna Acknowledgement Number aur saare payment proofs @smartwallet006 par bhejein aur apna poora issue English me explain karein (Support is active today).",
+      "bot_replies": [
+        "Dekho bhai, Bank Lien ya Hold laga hai toh ghabrao mat—apne saare proofs (khaas kar Acknowledgement Number aur bank screenshot) @smartwallet006 par bhejo aur poora issue English me explain kar do. Aaj support zyada active hai, jaldi help milegi!",
+        "Lien / Hold wale case me public chat me bank details mat share karna dost! Seedha @smartwallet006 par Acknowledgement Number + saare proofs send karo aur English me apni problem likh do — support aaj active hai!"
+      ]
+    },
+    {
+      "id": "how_to_earn",
+      "title": "💰 Smart Wallet Kaise Kaam Karta Hai (Commission & Order Guide)",
+      "keywords": ["commission", "kaise kamaye", "how to earn", "kitna milta", "percentage", "start kaise", "order kaise", "new hu", "register", "upi link", "mobikwik"],
+      "site_answer": "Smart Wallet me orders complete karke commission milta hai (Min order ₹100, Min withdraw ₹100). Slabs: ₹100-500 par 3%+₹8, ₹500-1000 par 3.5%+₹8, ₹1k-2k par 4%+₹8, ₹2k-3k par 4.5%+₹8, ₹5k-10k par 5%+₹8, ₹10k+ par 6%+₹8 max! Pehle apna UPI link karein, phir supported apps (Mobikwik Pay to Bank A/C, Freecharge, PhonePe Download, Moneyview, Paytm Business) se same UPI se pay karein.",
+      "bot_replies": [
+        "Welcome bhai! Smart Wallet me orders complete karke commission milta hai — Min order aur Min withdraw dono sirf ₹100 hai! Jaise ₹100 ke pehle order par 3% + ₹8 = ₹11 extra milte hain (total ₹111 withdraw kar sakte ho). Bade orders (₹10k+) par 6% + ₹8 tak milta hai! Bas Pocket UPI aur UPI Lite use mat karna.",
+        "Bahut simple hai dost: pehle OTP se apna UPI link karo, phir order leke Bank A/C aur IFSC copy-paste karke usi UPI se 20 min me pay kar do (Mobikwik me pehle Bank A/C daalna, phir IFSC!). Pocket UPI / UPI Lite bilkul use mat karna. Commission ₹100 par ₹11 se lekar ₹10k+ par 6%+₹8 tak milta hai!",
+        "Naye ho toh ye yaad rakhna bhai: order lene ki koi limit nahi hai (cancel max 10/day), aur Mobikwik, Freecharge, PhonePe Download, Moneyview ya Paytm Business hi use karna (Pocket UPI aur UPI Lite mana hai). Doubt ho toh @Elite_OwnerBot par pooch lo!"
+      ]
+    },
+    {
+      "id": "scam_alert",
+      "title": "🚨 Scam Alert & Official Support",
+      "keywords": ["otp", "password", "support", "customer care", "scam", "fraud", "fake"],
+      "site_answer": "Smart Wallet kabhi OTP, password ya login details nahi maangta. Order/ID/Lien help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot par contact karein.",
+      "bot_replies": [
+        "🚨 Savdhan raho bhai! Smart Wallet kabhi OTP, password ya login nahi maangta. App/Order ke liye sirf @smartwallet006 aur Team/Group help ke liye sirf @Elite_OwnerBot par hi bharosa karo!"
+      ]
+    }
+  ],
+  "group_rules": [
+    "Group me sirf Text aur Images allowed hain (Video/GIF/Stickers/Voice/Documents mana hain).",
+    "Kisi bhi tarah ka Link, Forwarded message, Phone number ya @mention share karna mana hai.",
+    "Chat me 'dm', 'bio', 'msg me' likhne par bot turant 1 ghante ke liye Mute kar dega.",
+    "App/Order/ID Freeze/Lien help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot use karein."
+  ]
+}
