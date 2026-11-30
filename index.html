@@ -1,1 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Wallet — Official Guide & Support</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #121929;
+      --border: #22304d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #10b981;
+      --blue: #3b82f6;
+      --purple: #6366f1;
+      --yellow: #f59e0b;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 14px; }
+    .container { max-width: 760px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(145deg, #16223b, #0e1525);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 18px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .status-pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+    }
+    .status-pill.maintenance {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(245, 158, 11, 0.45);
+      color: #fcd34d;
+    }
+    h1 { font-size: 27px; margin-bottom: 6px; letter-spacing: 0.4px; }
+    .tagline { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+    .notice-box {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13px;
+      color: #fecaca;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .btn {
+      display: inline-block;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 13.5px;
+      text-decoration: none;
+      color: #fff;
+      flex: 1;
+      min-width: 160px;
+      text-align: center;
+      transition: transform 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-green { background: var(--green); }
+    .btn-blue { background: var(--blue); }
+    .btn-purple { background: var(--purple); }
 
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px;
+      text-align: center;
+    }
+    .stat-label { font-size: 12px; color: var(--muted); }
+    .stat-val { font-size: 17px; font-weight: 700; margin-top: 3px; color: #fff; }
+
+    .section-title { font-size: 17px; font-weight: 700; margin: 20px 0 10px; color: #e2e8f0; }
+    .card-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 9px 8px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: #93c5fd; font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .rate-badge {
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    .list-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-bottom: 8px;
+      font-size: 13.5px;
+      color: #e2e8f0;
+    }
+    .search-box {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .faq-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+    .faq-title { font-weight: 700; font-size: 15px; margin-bottom: 6px; color: #93c5fd; }
+    .faq-body { font-size: 13.5px; color: #cbd5e1; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin: 24px 0 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div id="statusBadge" class="status-pill">Loading...</div>
+      <h1 id="appName">SMART WALLET</h1>
+      <p id="tagline" class="tagline">Loading guide...</p>
+      <div id="noticeBox" class="notice-box" style="display:none;"></div>
+      <div class="btn-row">
+        <a id="regBtn" href="#" target="_blank" class="btn btn-green">🚀 Register Official Link</a>
+        <a id="ownerBtn" href="#" target="_blank" class="btn btn-blue">📩 Contact Owner</a>
+        <a id="swSupportBtn" href="#" target="_blank" class="btn btn-purple">🛠️ App Support (@smartwallet006)</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="stat-card"><div class="stat-label">Minimum Order</div><div id="minOrd" class="stat-val">-</div></div>
+      <div class="stat-card"><div class="stat-label">Minimum Withdraw</div><div id="minWith" class="stat-val">-</div></div>
+      <div class="stat-card"><div class="stat-label">Withdraw Speed</div><div id="withTime" class="stat-val">-</div></div>
+      <div class="stat-card"><div class="stat-label">Cancel Limit</div><div id="cancelLim" class="stat-val">-</div></div>
+    </div>
+
+    <div class="section-title">💰 Commission Slabs</div>
+    <div class="card-box">
+      <table>
+        <thead><tr><th>Order Amount</th><th>Commission</th><th>Note</th></tr></thead>
+        <tbody id="slabsBody"></tbody>
+      </table>
+    </div>
+
+    <div class="section-title">📱 Supported Payment Apps</div>
+    <div id="appsList"></div>
+
+    <div class="section-title">⚠️ Important INR Order Rules (Must Read)</div>
+    <div id="goldenList"></div>
+
+    <div class="section-title">❓ Issues & Instant Solutions</div>
+    <input type="text" id="searchInput" class="search-box" placeholder="Search issue (withdraw, boost, 6 min, lien, freeze, deposit)..." />
+    <div id="faqList"></div>
+
+    <div class="section-title">🛡️ Group Safety Rules</div>
+    <div id="rulesList"></div>
+
+    <footer>Powered by NOVA Guard &bull; Order Failed = Funds Lost (Follow Rules Carefully)</footer>
+  </div>
+
+  <script>
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    let allTopics = [];
+
+    function renderFaqs(filterText = "") {
+      const box = document.getElementById("faqList");
+      const q = filterText.trim().toLowerCase();
+      const filtered = allTopics.filter(t =>
+        !q ||
+        t.title.toLowerCase().includes(q) ||
+        t.site_answer.toLowerCase().includes(q) ||
+        (t.keywords || []).some(k => k.toLowerCase().includes(q))
+      );
+      if (!filtered.length) {
+        box.innerHTML = `<div class="faq-card"><div class="faq-body">Koi matching topic nahi mila. Official Support ya Owner se contact karein!</div></div>`;
+        return;
+      }
+      box.innerHTML = filtered.map(t => `
+        <div class="faq-card">
+          <div class="faq-title">${escapeHtml(t.title)}</div>
+          <div class="faq-body">${escapeHtml(t.site_answer)}</div>
+        </div>
+      `).join("");
+    }
+
+    async function loadKnowledge() {
+      try {
+        const res = await fetch("./knowledge.json?v=" + Date.now());
+        const data = await res.json();
+
+        document.title = (data.app_name || "Smart Wallet") + " — Official Guide";
+        document.getElementById("appName").textContent = data.app_name || "SMART WALLET";
+        document.getElementById("tagline").textContent = data.tagline || "";
+        document.getElementById("regBtn").href = data.register_url || "#";
+
+        const ownerBot = data.owner_bot || "Elite_OwnerBot";
+        document.getElementById("ownerBtn").href = "https://t.me/" + ownerBot;
+        document.getElementById("ownerBtn").textContent = "📩 Contact @" + ownerBot;
+
+        const swBot = data.app_support_bot || "smartwallet006";
+        document.getElementById("swSupportBtn").href = "https://t.me/" + swBot;
+        document.getElementById("swSupportBtn").textContent = "🛠️ App Support (@" + swBot + ")";
+
+        const st = data.live_status || {};
+        const badge = document.getElementById("statusBadge");
+        badge.textContent = st.badge_text || "🟢 Active";
+        if (st.mode && st.mode !== "normal") badge.classList.add("maintenance");
+        if (st.notice) {
+          const nb = document.getElementById("noticeBox");
+          nb.textContent = st.notice;
+          nb.style.display = "block";
+        }
+
+        const qi = data.quick_info || {};
+        document.getElementById("minOrd").textContent = qi.min_order || "-";
+        document.getElementById("minWith").textContent = qi.min_withdraw || "-";
+        document.getElementById("withTime").textContent = qi.withdraw_time || "-";
+        document.getElementById("cancelLim").textContent = qi.daily_cancel_limit || "-";
+
+        document.getElementById("slabsBody").innerHTML = (data.commission_slabs || []).map(s => `
+          <tr>
+            <td><b>${escapeHtml(s.range)}</b></td>
+            <td><span class="rate-badge">${escapeHtml(s.rate)}</span></td>
+            <td style="color:#94a3b8;">${escapeHtml(s.example)}</td>
+          </tr>
+        `).join("");
+
+        document.getElementById("appsList").innerHTML = (data.supported_apps || []).map(a =>
+          `<div class="list-item">✅ ${escapeHtml(a)}</div>`
+        ).join("");
+
+        document.getElementById("goldenList").innerHTML = (data.golden_rules || []).map(g =>
+          `<div class="list-item">${escapeHtml(g)}</div>`
+        ).join("");
+
+        allTopics = data.topics || [];
+        renderFaqs();
+
+        document.getElementById("rulesList").innerHTML = (data.group_rules || []).map((r, i) =>
+          `<div class="list-item"><b>${i + 1}.</b> ${escapeHtml(r)}</div>`
+        ).join("");
+      } catch (err) {
+        document.getElementById("statusBadge").textContent = "⚠️ Could not load knowledge.json";
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => renderFaqs(e.target.value));
+    loadKnowledge();
+  </script>
+</body>
+</html>
