@@ -218,6 +218,22 @@
         "Hinglish baby reply 1",
         "Hinglish baby reply 2"
       ]
+    },
+    {
+      "id": "smart_wallet_phonepe",
+      "title": "📲 Smart Wallet se PhonePe download",
+      "keywords": [
+        "smart wallet",
+        "phonepe",
+        "download",
+        "apk",
+        "app"
+      ],
+      "site_answer": "Smart Wallet se aap PhonePe app download nahi kar sakte. Smart Wallet ek digital wallet hai jo payments aur rewards ke liye use hota hai, jabki PhonePe ek separate mobile app hai. PhonePe download karne ke liye Google Play Store ya Apple App Store par jaa kar app install karein, ya PhonePe ki official website se APK download karen (Android ke liye).",
+      "bot_replies": [
+        "Bilkul! Smart Wallet se directly PhonePe download nahin hota, lekin aap Google Play Store se PhonePe app install kar sakte ho. 😊",
+        "Aapko PhonePe download karne ke liye Play Store ya App Store jaa kar app install karna hoga. Smart Wallet se direct download option nahi hai. 🚀"
+      ]
     }
   ],
   "image_rules": [
