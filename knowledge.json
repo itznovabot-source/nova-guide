@@ -1,322 +1,340 @@
 {
   "app_name": "SMART WALLET",
   "tagline": "Official Commission Guide, Order Rules & 24/7 Community Support",
-  "register_url": "https://t.me/Elite_OwnerBot",
-  "owner_bot": "Elite_OwnerBot",
+  "register_url": "",
+  "owner_bot": "",
   "app_support_bot": "smartwallet006",
-  "group_url": "https://t.me/Elite_OwnerBot",
+  "group_url": "",
   "live_status": {
     "mode": "normal",
     "badge_text": "🟢 Smart Wallet Active — Support Extra Active Today",
-    "notice": "⚠️ SCAM ALERT: Smart Wallet kabhi bhi OTP, password ya app login nahi maangta! App/Order help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot use karein."
+    "notice": "⚠️ SCAM ALERT: Smart Wallet kabhi bhi OTP, password ya app login nahi maangta! App/Order/Lien/ID help ke liye sirf @smartwallet006 par contact karein."
   },
   "quick_info": {
     "min_order": "₹100",
     "min_withdraw": "₹100",
-    "withdraw_time": "~10 Minutes",
+    "withdraw_time": "~10 Min (12AM–5AM Flash)",
     "daily_cancel_limit": "Max 10 Cancels/Day"
   },
   "commission_slabs": [
     {
-      "range": "₹100 – ₹500",
+      "range": "₹0 – ₹500",
       "rate": "3% + ₹8",
       "example": "₹100 par ₹11 extra = ₹111"
     },
     {
-      "range": "₹500 – ₹1,000",
+      "range": "₹501 – ₹1,000",
       "rate": "3.5% + ₹8",
-      "example": "Auto commission credit"
+      "example": "Mid slab commission"
     },
     {
-      "range": "₹1,000 – ₹2,000",
+      "range": "₹1,001 – ₹2,000",
       "rate": "4% + ₹8",
-      "example": "Round figure withdraw fast"
+      "example": "Higher order margin"
     },
     {
-      "range": "₹2,000 – ₹3,000",
-      "rate": "4.5% + ₹8",
-      "example": "Higher margin per order"
-    },
-    {
-      "range": "₹5,000 – ₹10,000",
+      "range": "₹2,001 – ₹10,000",
       "rate": "5% + ₹8",
       "example": "Pro earner slab"
     },
     {
-      "range": "₹10,000+",
-      "rate": "6% + ₹8 (Max)",
+      "range": "₹10,001 – ₹50,000",
+      "rate": "6% + ₹8",
       "example": "Maximum commission slab"
     }
   ],
   "supported_apps": [
-    "Mobikwik (Use 'Pay to Bank A/C' — Copy Bank A/C first, then IFSC)",
+    "PhonePe (Best Tool — SW khud ka alag PhonePe version deta hai jisme withdraw super fast hota hai)",
+    "Mobikwik (Deposit aur Withdraw dono ke liye badhiya — 'Pay to Bank A/C' use karein, pehle Bank A/C phir IFSC)",
     "Freecharge",
-    "PhonePe (Download Version)",
     "Moneyview (No UPI Lite)",
     "Paytm Business (No UPI Lite)"
   ],
   "golden_rules": [
-    "❌ Pocket UPI (Mobikwik) aur UPI Lite (Moneyview/Paytm) bilkul use na karein — Order Fail = Funds Lost!",
-    "✅ Order lene ke baad Bank A/C, IFSC aur Amount hamesha COPY-PASTE karein (haath se type na karein).",
-    "✅ Agar IFSC match na ho toh turant Order Cancel karein (din me max 10 cancel allowed hain).",
-    "✅ Jis UPI se order liya hai, EXACT usi UPI se Exact Amount 20 minutes ke andar pay karein.",
-    "✅ Pay karne ke baad 'Paid' par tap karein aur UPI ID ko 'Online' rakhein. Pay karne ke baad 'Cancel' button galti se bhi na dabayein!"
+    "❌ Pocket UPI aur UPI Lite bilkul use na karein — Order Fail = Funds Lost!",
+    "❌ SW me integrated UPI se personal transactions (doston ko bhejna/lena) bilkul na karein — yahi ID ban hone ka sabse bada reason hai.",
+    "❌ Regular basis par zyada orders cancel na karein aur bar-bar alag devices me ID login na karein.",
+    "✅ Order lene ke baad Bank A/C, IFSC, Amount aur Name verify karke COPY-PASTE se pay karein (20 min ke andar).",
+    "✅ Best Banks for SW: PNB (Besttt), UCO, SBI, Airtel, Jio."
   ],
   "topics": [
     {
       "id": "boost_withdraw",
       "title": "⚡ Boost Withdraw / Boost Sell",
-      "keywords": [
-        "boost",
-        "boost withdraw",
-        "boost sell",
-        "boosting"
-      ],
-      "site_answer": "Agar aapka withdrawal boosting par hai toh thoda wait karein aur Smart Wallet application ko open rakhein.",
+      "keywords": ["boost", "boost withdraw", "boost sell", "boosting"],
+      "site_answer": "Agar aapka withdrawal boosting par hai toh wait karein aur Smart Wallet application ko open rakhein.",
       "bot_replies": [
-        "Boosting wait bhai — apna Smart Wallet application open rakhna, process ho raha hai! ⏳",
-        "Boosting chal rahi hai dost, thoda wait karo aur application ko open hi rakhna!",
-        "Wait karo bhai, boosting wait hai — Smart Wallet app open rakho, jaldi clear ho jayega ✅"
+        "Boosting wait babu — apna Smart Wallet application open rakhna, process ho raha hai! ⏳🚀",
+        "Boosting chal rahi hai jaanu, thoda wait karo aur application ko open hi rakhna ❤️",
+        "Wait karo babu, boosting wait hai — Smart Wallet app open rakho, jaldi clear ho jayega ✅"
       ]
     },
     {
       "id": "withdraw_guide",
-      "title": "💸 Fast Withdraw & Not Going In Progress Fix",
-      "keywords": [
-        "withdraw",
-        "withraw",
-        "widraw",
-        "widrw",
-        "payout",
-        "in progress",
-        "nikal nahi",
-        "paise nahi aaye",
-        "round figure",
-        "fast withdraw"
-      ],
-      "site_answer": "Withdraw usually ~10 mins me aa jata hai. Jitni zyada UPI linked hongi utna fast hoga. Round Figure me lagayein (1000-1020, 2000-2020, 3000-3020). Agar in progress na jaye toh: 1) Phone Restart karein, 2) Cache Clear karein, 3) SW ka Data Clear karein, 4) App open karke khula rakhein.",
+      "title": "💸 Fast Withdraw Guide & Night Flash Speed",
+      "keywords": ["withdraw", "withraw", "widraw", "widrw", "payout", "fast withdraw", "round figure", "clear data", "12 se 5"],
+      "site_answer": "App open rakh kar Fast Withdraw par click karte rahein. Pehle check karein amount Round Figure me hai ya nahi (sirf 1000-1020, 2000-2020 jaisa, 900-920 nahi!). Phir bhi na aaye toh phone restart karke SW ka clear data karein aur app open rakhein. Usually raat 12 se 5 baje tak withdraw speed fully flashing hoti hai.",
       "bot_replies": [
-        "Bhai Smart Wallet me withdraw ~10 min me aa jata hai! Fast withdraw ke liye hamesha Round Figure me lagao (jaise 1000-1020 ya 2000-2020) aur zyada UPI link rakho. Agar 'In Progress' na ja raha ho toh: Phone Restart karo -> SW ka Cache & Data Clear karo -> App dobara open karke khula rakho!",
-        "Withdraw atak raha hai toh ye try karo dost: pehle Phone Restart karo, phir Smart Wallet ka Cache aur Clear Data karke App open rakho. Aur haan, 1k-1020 ya 2k-2020 jaise Round Figure amount par withdraw sabse tez aata hai!",
-        "Tension mat lo! Min withdraw ₹100 hai aur ~10 min lagte hain. Agar progress me nahi ja raha toh SW app ka Clear Cache + Clear Data karke phone restart karo aur app open chhod do. Fir bhi problem aaye toh @smartwallet006 par check karwao!"
+        "Babu app open rakho aur Fast Withdraw par click karte raho! Pehle check kar lo amount round figure me hai ya nahi — round figure sirf 1000-1020, 2000-2020 hota hai (900-920 nahi okk!). Na aaye toh phone restart -> SW clear data -> app open rakho. Waise raat 12 se 5 baje tak speed fully flashing hoti hai 🔥",
+        "Jaanu Fast Withdraw tap karte raho aur app open rakho! Amount 1000-1020 ya 2000-2020 round figure rakho (900-920 nahi). Agar phir bhi nahi aa raha toh phone restart karke clear data karo aur app open chhod do — raat 12 se 5 baje tak toh speed ekdum flashing chalti hai ❤️"
       ]
     },
     {
       "id": "order_pending",
-      "title": "⏳ Order Pending (6+ Minutes) & Payment Rules",
-      "keywords": [
-        "order pending",
-        "6 min",
-        "locked order",
-        "paid",
-        "stuck",
-        "order fail",
-        "order nahi",
-        "pocket upi",
-        "upi lite",
-        "ifsc",
-        "cancel order"
-      ],
-      "site_answer": "Agar payment ke 6 minute baad bhi order pending hai: 1) 'Locked Order' (yellow button) par tap karein, 2) Phir se 'Paid' par tap karein, 3) Payment wali UPI ID ko 'Online' rakhein. Pay karne ke baad Cancel bilkul na dabayein!",
+      "title": "⏳ What If Order Not Paid Automatically",
+      "keywords": ["order pending", "not paid", "locked order", "paid", "stuck", "order nahi", "order fail"],
+      "site_answer": "Agar order automatically paid nahi hua toh: 1) Pehle Order Lock karein, 2) Phone Restart karein aur dubara try karein, 3) Phir bhi na ho toh @smartwallet006 ko proper format me bhej dein, wo success kar degi.",
       "bot_replies": [
-        "Bhai agar payment kiye 6 minute ho gaye aur order pending hai, toh ghabrao mat: pehle Yellow 'Locked Order' button dabao -> phir dubara 'Paid' par tap karo -> aur apni UPI ID ko 'Online' rakho! (Galti se Cancel mat dabana). Na solve ho toh @smartwallet006 par proof bhej do.",
-        "6 min baad bhi order pending dikhe toh ye 3 step karo dost: 1) 'Locked Order' tap karo, 2) Phir 'Paid' dabao, 3) App aur UPI Online rakho. Iske baad bhi issue rahe toh @smartwallet006 par screenshot bhej dena!",
-        "Order pending me dubara payment bilkul mat karna bhai! Bas 'Locked Order' par tap karke phir se 'Paid' dabao aur UPI online rakho. Help ke liye official support @smartwallet006 par contact karo."
+        "Babu agar order automatic paid nahi hua toh: pehle Order Lock karo -> Phone Restart karo -> dubara try karo! Agar phir bhi nahi ho raha toh @smartwallet006 ko proper format me bhej do, wo success kar degi ❤️",
+        "Tension mat lo jaanu! Order lock karo aur phone restart karke dubara try karo — phir bhi na ho toh proper format me @smartwallet006 par bhej dena, success ho jayega ✅"
       ]
     },
     {
       "id": "id_freeze",
-      "title": "🔐 ID Frozen / Account Freeze Solution",
-      "keywords": [
-        "id freeze",
-        "id friz",
-        "freezed",
-        "frozen",
-        "account freeze",
-        "id block",
-        "account block",
-        "unfreeze",
-        "suspend"
-      ],
-      "site_answer": "Agar aapki ID freeze ho gayi hai toh official support @smartwallet006 par apni ID aur Screenshot bhej kar exact message likhein: 'ID FREEZED PLEASE UNFREEZE'.",
+      "title": "🔐 SW ID Freeze Appeal",
+      "keywords": ["id freeze", "id friz", "freezed", "frozen", "account freeze", "unfreeze", "suspend"],
+      "site_answer": "Agar aapki SW ID freeze ho gayi hai aur aapko lagta hai bina galti ke hui hai, toh @smartwallet006 par ID aur screenshot bhej kar appeal karein ('ID FREEZED PLEASE UNFREEZE').",
       "bot_replies": [
-        "Bhai agar ID freeze ho gayi hai toh tension mat lo! Seedha official support @smartwallet006 par jao, apni ID aur Image/Screenshot bhejo aur likho: 'ID FREEZED PLEASE UNFREEZE' ✅",
-        "ID freeze hone par group me detail mat daalna dost—direct @smartwallet006 par screenshot aur ID bhej kar likho 'ID FREEZED PLEASE UNFREEZE', support aaj extra active hai, check ho jayega!"
+        "Babu agar aapki SW ID freeze ho gayi hai aur aapko lag raha hai ki bina galti ke freeze hui hai, toh @smartwallet006 ke paas apni ID + image bhej kar appeal kar sakte ho ('ID FREEZED PLEASE UNFREEZE') ❤️",
+        "ID freeze hone par group me details mat daalna jaanu — agar bina galti ke freeze hui hai toh seedha @smartwallet006 par ID aur screenshot bhej kar appeal karo ✅"
       ]
     },
     {
       "id": "lien_hold",
-      "title": "🏦 Bank Lien / Amount Hold Solution",
-      "keywords": [
-        "lien",
-        "lein",
-        "bank hold",
-        "amount hold",
-        "on hold",
-        "hold lag",
-        "cyber hold",
-        "acknowledgement",
-        "acknowledge",
-        "bank freeze"
-      ],
-      "site_answer": "Bank Lien ya Hold lagne par apna Acknowledgement Number aur saare payment proofs @smartwallet006 par bhejein aur apna poora issue English me explain karein (Support is active today).",
+      "title": "🏦 Bank Lien Issue",
+      "keywords": ["lien", "lein", "acknowledgement", "acknowledge", "complaint letter", "cyber hold"],
+      "site_answer": "Agar Lien lag gayi toh bank se contact karke Acknowledgement Number nikal ke laayein, aur bank proofs + complaint letter scan karke @smartwallet006 ko proper format me bhej dein — Lien/Hold issues wahi dekhti hai.",
       "bot_replies": [
-        "Dekho bhai, Bank Lien ya Hold laga hai toh ghabrao mat—apne saare proofs (khaas kar Acknowledgement Number aur bank screenshot) @smartwallet006 par bhejo aur poora issue English me explain kar do. Aaj support zyada active hai, jaldi help milegi!",
-        "Lien / Hold wale case me public chat me bank details mat share karna dost! Seedha @smartwallet006 par Acknowledgement Number + saare proofs send karo aur English me apni problem likh do — support aaj active hai!"
+        "Babu agar Lien lag gayi hai toh bank se contact karo aur Acknowledgement Number nikal ke lao! Phir bank proofs aur complaint letter ko scan karke @smartwallet006 ke paas proper format me bhej do — Lien/Hold ke issues wahi dekhti hai ❤️",
+        "Lien case me ghabrao mat jaanu: bank se Acknowledgement Number lao aur bank proofs + complaint letter scan karke proper format me @smartwallet006 par bhej do, wahi handle karti hain ✅"
       ]
     },
     {
       "id": "how_to_earn",
-      "title": "💰 Smart Wallet Kaise Kaam Karta Hai (Commission & Order Guide)",
-      "keywords": [
-        "commission",
-        "kaise kamaye",
-        "how to earn",
-        "kitna milta",
-        "percentage",
-        "start kaise",
-        "order kaise",
-        "new hu",
-        "register",
-        "upi link",
-        "mobikwik"
-      ],
-      "site_answer": "Smart Wallet me orders complete karke commission milta hai (Min order ₹100, Min withdraw ₹100). Slabs: ₹100-500 par 3%+₹8, ₹500-1000 par 3.5%+₹8, ₹1k-2k par 4%+₹8, ₹2k-3k par 4.5%+₹8, ₹5k-10k par 5%+₹8, ₹10k+ par 6%+₹8 max! Pehle apna UPI link karein, phir supported apps se same UPI se pay karein.",
+      "title": "💰 Smart Wallet Slabs & Earning Overview",
+      "keywords": ["commission", "kaise kamaye", "how to earn", "kitna milta", "percentage", "slab", "new hu"],
+      "site_answer": "Smart Wallet me orders complete karke commission milta hai (Min order ₹100, Min withdraw ₹100). Slabs: 0-500 par 3%+₹8, 501-1000 par 3.5%+₹8, 1001-2000 par 4%+₹8, 2001-10000 par 5%+₹8, 10001-50000 par 6%+₹8.",
       "bot_replies": [
-        "Welcome bhai! Smart Wallet me orders complete karke commission milta hai — Min order aur Min withdraw dono sirf ₹100 hai! ₹100 ke pehle order par ₹11 extra (total ₹111) milte hain, aur ₹10k+ par 6% + ₹8 tak! Bas Pocket UPI aur UPI Lite use mat karna.",
-        "Bahut simple hai dost: pehle OTP se apna UPI link karo, phir order leke Bank A/C aur IFSC copy-paste karke usi UPI se 20 min me pay kar do (Mobikwik me pehle Bank A/C daalna, phir IFSC!). Doubt ho toh @Elite_OwnerBot par pooch lo!"
+        "Welcome babu! Smart Wallet me orders complete karke commission milta hai (Min ₹100). Slabs: ₹0-500 par 3%+₹8, ₹501-1000 par 3.5%+₹8, ₹1k-2k par 4%+₹8, ₹2k-10k par 5%+₹8, aur ₹10k-50k par 6%+₹8! Bas rules follow karo aur chill reh ke khelo ❤️",
+        "Bahut easy hai jaanu! Pehle UPI connect karo, phir orders complete karo — ₹100 se leke ₹50k tak mast commission slabs hain (3%+₹8 se 6%+₹8 tak) 🔥"
+      ]
+    },
+    {
+      "id": "agent_unlock",
+      "title": "🚫 Agent Unlock Policy (Strictly Do Not Discuss)",
+      "keywords": ["agent unlock", "agent unlok", "unlock agent", "agent"],
+      "site_answer": "STRICT RULE FOR NOVA: Agent unlock ke baare me kuch bhi nahi batana hai. Agar koi puche toh politely mana kar do aur order/withdraw ke baare me baat karo.",
+      "bot_replies": [
+        "Babu Agent Unlock ke baare me main kuch bhi nahi bata sakti ❤️ Baaki order, withdraw ya UPI me koi help chahiye toh pooch lo!",
+        "Sorry jaanu, Agent Unlock ke baare me mujhe kuch nahi batana hai — koi aur Smart Wallet doubt ho toh bolo babes ❤️"
+      ]
+    },
+    {
+      "id": "order_buy",
+      "title": "🛒 How To Buy Order in SW",
+      "keywords": ["buy order", "order kaise", "order buy", "go pay", "order lena", "complete order", "utr submit"],
+      "site_answer": "Sabse pehle order select karna hai -> UPI choose karni hai ki kis se order lena hai -> Go Pay par click karna hai -> Payment app me A/C number, IFSC, amount, name verify karke payment complete karein -> Usually UTR submit nahi karna padta automatic success ho jata hai, zaroorat ho toh UTR submit karke Paid click karein.",
+      "bot_replies": [
+        "Bahut simple hai babu: sabse pehle order select karo -> UPI choose karo -> 'Go Pay' par click karo -> payment app me A/C number, IFSC, amount aur name verify karke pay kar do! Usually UTR submit nahi karna padta, automatic success ho jata hai (zaroorat ho toh UTR daal ke Paid click karo) ❤️",
+        "Order lene ke liye jaanu: Order select -> UPI choose -> Go Pay -> payment app me saari details (A/C, IFSC, Amount, Name) verify karke pay kar do, apne aap success ho jayega ✅"
+      ]
+    },
+    {
+      "id": "upi_link",
+      "title": "🔗 How To Connect / Add / Link UPI to SW",
+      "keywords": ["add upi", "link upi", "connect upi", "upi add", "upi link kaise", "upi connect", "send otp"],
+      "site_answer": "UPI section me jayein -> Kaunsi UPI app connect karni hai select karein -> Apna number SW me likhein -> Send OTP -> OTP daal kar verify karein -> Saari UPI IDs aa jayengi -> Payment aur Withdraw wali UPI ID select karke Confirm karein.",
+      "bot_replies": [
+        "SW me UPI add karne ke liye babu: 1) UPI section me jao, 2) UPI app select karo, 3) Apna number likh ke Send OTP dabao, 4) OTP daal kar verify karo, 5) Saamne saari UPI IDs aa jayengi — jisse pay aur withdraw karna hai wo select karke Confirm kar do! ✅",
+        "Simple steps hain jaanu: UPI section -> App select -> Number dalo -> Send OTP -> Verify OTP -> Apni UPI ID select karke Confirm dabao, UPI add ho jayegi ❤️"
+      ]
+    },
+    {
+      "id": "bank_hold",
+      "title": "🏛️ Bank Hold Lag Gaya Toh Kya Karein",
+      "keywords": ["bank hold", "hold lag", "amount hold", "on hold", "account hold", "hold hatwa"],
+      "site_answer": "Agar bank me hold lag gaya hai toh apni Bank branch visit karein aur wahan se hold hatwa sakte ho.",
+      "bot_replies": [
+        "Babu agar bank me hold lag gaya hai toh seedha apni Bank visit karo aur wahan se hold hatwa sakte ho ❤️ (Aur agar Lien laga ho toh bank se Acknowledgement number leke @smartwallet006 par bhejna).",
+        "Bank hold hatwane ke liye aapko apni Bank branch visit karni padegi jaanu — wahan se hold hat jayega ✅"
+      ]
+    },
+    {
+      "id": "ban_reasons",
+      "title": "⚠️ Reasons For Ban / Freeze ID",
+      "keywords": ["ban kyu", "freeze kyu", "id ban", "personal transaction", "reason for ban", "device login", "ban reason"],
+      "site_answer": "1) SW me integrated UPI se personal transactions (doston ko lena/dena) bilkul mat karein — non-SW app use karein (yahi main ban reason hai). 2) Pocket UPI use mat karein. 3) Regular basis par zyada orders cancel na karein. 4) Bar-bar alag devices me login na karein. Rules follow karein aur chill reh ke khelein!",
+      "bot_replies": [
+        "Suno babes, ID ban/freeze hone ke main reasons ye hain: 1) SW me linked UPI se personal transactions mat karo (dost ko paisa bhejna/lena non-SW app se karo — mainly isi wajah se ID ban hota hai!), 2) Pocket UPI mat use karo, 3) Regular zyada orders cancel mat karo, 4) Bar-bar alag-alag device me login mat karo! Rules follow karo aur chill reh ke khelo ❤️",
+        "ID bachani hai toh bas ye yaad rakho babu: SW wali UPI se personal transactions bilkul band rakho, Pocket UPI mat chalao, zyada cancel mat karo aur bar-bar device change mat karo ✅"
+      ]
+    },
+    {
+      "id": "best_tool",
+      "title": "📱 Which Tool / UPI Is Best For SW",
+      "keywords": ["best tool", "best upi", "kaun sa upi", "konsa upi", "phonepe", "mobikwik", "konsa app", "best app"],
+      "site_answer": "PhonePe best tool mana jata hai — Smart Wallet khud ka ek alag PhonePe version deta hai jisme withdraw kaafi fast hai. Uske baad Mobikwik bhi deposit aur withdraw dono ke liye sahi hai.",
+      "bot_replies": [
+        "Babu PhonePe sabse best tool hai! Smart Wallet khud ka ek alag PhonePe version deta hai jisme withdraw kaafi fast hota hai 🔥 Uske baad Mobikwik bhi deposit aur withdraw dono ke liye badhiya hai ❤️",
+        "Best tool pucho toh PhonePe #1 hai jaanu (SW ke alag PhonePe version me withdraw rocket fast aata hai), aur #2 par Mobikwik bhi mast hai ✅"
+      ]
+    },
+    {
+      "id": "withdraw_success_not_in_bank",
+      "title": "📄 History Me Successful Withdraw Par Bank Me Nahi Aaya",
+      "keywords": ["history me success", "successful withdraw", "bank me nahi aaya", "bank me nhi aya", "statement", "bank me nhi"],
+      "site_answer": "Agar SW history me withdraw successful bata raha hai par bank me nahi aaya, toh Bank Statement aur saare proofs ke saath @smartwallet006 ko contact karein aur proper English me sab explain karein — ho jayega.",
+      "bot_replies": [
+        "Babu agar SW history me withdraw Successful dikha raha hai par bank me nahi aaya, toh apna Bank Statement aur saare proofs ke saath @smartwallet006 ko contact karo aur proper English language me sab explain kar do — solve ho jayega ❤️",
+        "Bank Statement + saare proofs lekar @smartwallet006 ko proper English me apna issue samjhao jaanu, zaroor resolve ho jayega ✅"
+      ]
+    },
+    {
+      "id": "usdt_rate",
+      "title": "💱 USDT Price & TRC20 Reward",
+      "keywords": ["usdt", "trc20", "dollar", "crypto", "108", "97"],
+      "site_answer": "USDT ka price abhi ₹108 hai aur TRC20 network available hai. Market price ₹97 hai matlab isme 11.3% reward milega.",
+      "bot_replies": [
+        "Babu abhi USDT ka price ₹108 hai aur TRC20 network available hai! Market price ₹97 hai — matlab seedha 11.3% reward milega 🔥💰",
+        "USDT rate ₹108 chal raha hai jaanu (TRC20 network) — ₹97 market price ke hisaab se 11.3% reward milega! Mast profit hai ❤️"
+      ]
+    },
+    {
+      "id": "offline_pause",
+      "title": "⏸️ Withdraw Offline Pause Me Chala Gaya",
+      "keywords": ["offline pause", "pause ho gaya", "pause me", "withdraw pause"],
+      "site_answer": "Agar withdraw offline pause me chala gaya toh tool relink karein, apne aap hat jayega.",
+      "bot_replies": [
+        "Tension mat lo babu! Agar withdraw Offline Pause me chala gaya hai toh apna tool relink karo — wo apne aap hat jayega ✅",
+        "Tool ko bas ek baar relink kar lo jaanu, Offline Pause apne aap hat jayega ❤️"
+      ]
+    },
+    {
+      "id": "tool_relink_repeat",
+      "title": "🔄 Tool Bar-Bar Relink Ho Raha Hai",
+      "keywords": ["bar bar relink", "baar baar relink", "relink ho rha", "relink ho raha", "new upi"],
+      "site_answer": "Tool ko link karein aur ek baar new UPI create karke dubara link kar lein.",
+      "bot_replies": [
+        "Agar tool bar-bar relink ho raha hai babu, toh tool link karo aur ek baar new UPI ID create karke dubara link kar lo — problem solve ho jayegi ✅",
+        "Jaanu ek nayi UPI ID bana kar tool ko dubara link kar lo, bar-bar relink hona band ho jayega ❤️"
+      ]
+    },
+    {
+      "id": "phonepe_no_upi_list",
+      "title": "📵 PhonePe Authorize Par UPI List Nahi Aa Raha",
+      "keywords": ["upi list nahi", "authorize", "background permission", "unrestricted", "manage app if unused", "phonepe authorize"],
+      "site_answer": "1) Sabse pehle phone restart karein. 2) Check karein SW aur PhonePe dono ki background permission ON ho aur battery 'Unrestricted' par rahe. 3) 'Manage app if unused' option OFF kar dein. Phir link try karein.",
+      "bot_replies": [
+        "PhonePe authorize par UPI list nahi aa raha toh babu: 1) Sabse pehle phone restart karo, 2) Check karo SW aur PhonePe dono ki Background Permission ON ho aur battery 'Unrestricted' par rahe, 3) 'Manage app if unused' ko OFF kar do — phir link karne ka try karo! ✅",
+        "Jaanu phone restart karke SW aur PhonePe dono ka background permission Unrestricted rakho aur 'Manage app if unused' OFF kar do — phir UPI list aa jayegi ❤️"
+      ]
+    },
+    {
+      "id": "switch_network_24h",
+      "title": "🌐 24 Hours Switch Network Error (Relink)",
+      "keywords": ["24 hour", "24h", "switch network", "network error", "jio", "airtel", "wifi", "same network"],
+      "site_answer": "24 hours ka gap lein, bar-bar relink try na karein. 24 hours baad kisi se Wi-Fi leke (doosre network ka: Jio tha toh Airtel Wi-Fi, Airtel tha toh Jio/Vi — same network nahi!) SW dubara login karke relink try karein.",
+      "bot_replies": [
+        "Babu agar tools relink karne par 24 hours Switch Network error aa raha hai toh bar-bar try mat karte raho — poora 24 hours ka gap lo! 24h baad kisi doosre network ka Wi-Fi leke (Jio tha toh Airtel Wi-Fi, Airtel tha toh Jio/Vi — same network bilkul nahi!) SW dubara login karke relink try karna ✅",
+        "24h Switch Network error me 24 ghante ruk jao jaanu! Phir doosre carrier ke Wi-Fi (Jio -> Airtel ya Airtel -> Jio/Vi) se SW relogin karke relink karna, turant ho jayega ❤️"
+      ]
+    },
+    {
+      "id": "best_banks",
+      "title": "🏦 Best Banks For SW",
+      "keywords": ["best bank", "kaun sa bank", "konsa bank", "pnb", "uco", "sbi", "airtel bank", "jio bank"],
+      "site_answer": "Best banks for SW: PNB (Besttt), UCO, SBI, Airtel, Jio.",
+      "bot_replies": [
+        "Smart Wallet ke liye best banks hain babu: PNB (Besttt 🏆), UCO, SBI, Airtel, aur Jio! ❤️",
+        "PNB sabse besttt hai jaanu! Uske alawa UCO, SBI, Airtel aur Jio bank bhi SW me mast chalte hain 🔥"
+      ]
+    },
+    {
+      "id": "withdraw_processing_limit",
+      "title": "⏳ Processing Me Ja Raha Par Bank Me Nahi Aa Raha",
+      "keywords": ["processing me", "primary bank", "bank limit", "baki bande", "dusra bank"],
+      "site_answer": "Agar doosra bank hai toh Primary Bank change karein aur apni bank limit check karein (kyunki baaki bande easily withdraw receive kar paa rahe hain).",
+      "bot_replies": [
+        "Babu agar withdraw processing me ja raha hai par bank me nahi aa raha (jabki baaki sab log easily receive kar paa rahe hain), toh agar aapke paas doosra bank hai toh Primary Bank change karo aur check karo ki bank me limit wagera toh nahi laga hai! ❤️",
+        "Jaanu sabko withdraw mil raha hai toh apna Primary Bank change karke dekho aur bank ki daily limit check kar lo ✅"
+      ]
+    },
+    {
+      "id": "deposit_problem",
+      "title": "💳 Deposit / Recharge Issue",
+      "keywords": ["deposit nahi", "deposit problem", "add money nahi", "recharge nahi", "paise kat", "utr pending", "deposit fail"],
+      "site_answer": "Pocket UPI ya UPI Lite bilkul use na karein. Agar paisa kat gaya hai toh UTR + Payment Screenshot + User ID @smartwallet006 par bhejein.",
+      "bot_replies": [
+        "Babu deposit issue ho toh Pocket UPI / UPI Lite bilkul use mat karna. Apna UTR + Payment Screenshot + User ID seedha @smartwallet006 par bhej do ❤️"
       ]
     },
     {
       "id": "scam_alert",
-      "title": "🚨 Scam Alert & Official Support",
-      "keywords": [
-        "otp",
-        "password",
-        "support",
-        "customer care",
-        "scam",
-        "fraud",
-        "fake"
-      ],
-      "site_answer": "Smart Wallet kabhi OTP, password ya login details nahi maangta. Order/ID/Lien help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot par contact karein.",
+      "title": "🚨 Scam Alert & Official App Support",
+      "keywords": ["otp", "password", "support", "customer care", "scam", "fraud", "fake"],
+      "site_answer": "Smart Wallet kabhi OTP, password ya app login nahi maangta. Hamesha official customer support @smartwallet006 par hi contact karein.",
       "bot_replies": [
-        "🚨 Savdhan raho bhai! Smart Wallet kabhi OTP, password ya login nahi maangta. App/Order ke liye sirf @smartwallet006 aur Team/Group help ke liye sirf @Elite_OwnerBot par hi bharosa karo!"
+        "🚨 Savdhan raho babu! Smart Wallet kabhi OTP, password ya login nahi maangta. App support ke liye sirf @smartwallet006 par hi contact karo ❤️"
       ]
     },
     {
-      "id": "old_version",
-      "title": "📱 Old Version Fast Buy & Sell",
-      "keywords": [
-        "old app",
-        "fast buy",
-        "fast sell",
-        "best version"
-      ],
-      "site_answer": "Smart Wallet ka purana version ek hi phone par install karke aap buy aur sell dono kaam jaldi aur smoothly kar sakte hain. Is version me buy aur sell dono ke liye speed optimized hai aur koi delay nahi hota, isliye yeh sabse best choice hai jab aapko turant transaction chahiye.",
+      "id": "unknown_fallback_rule",
+      "title": "ℹ️ Unknown Issue Default Rule",
+      "keywords": ["unknown_rule_help"],
+      "site_answer": "IMPORTANT FOR NOVA: Jo bhi Smart Wallet ka topic NOVA ko samajh na aaye, usme seedha bolna hai ki official app customer support @smartwallet006 se contact kar lo.",
       "bot_replies": [
-        "Hinglish baby reply 1",
-        "Hinglish baby reply 2"
-      ]
-    },
-    {
-      "id": "smart_wallet_phonepe",
-      "title": "📲 Smart Wallet se PhonePe download",
-      "keywords": [
-        "smart wallet",
-        "phonepe",
-        "download",
-        "apk",
-        "app"
-      ],
-      "site_answer": "Smart Wallet se aap PhonePe app download nahi kar sakte. Smart Wallet ek digital wallet hai jo payments aur rewards ke liye use hota hai, jabki PhonePe ek separate mobile app hai. PhonePe download karne ke liye Google Play Store ya Apple App Store par jaa kar app install karein, ya PhonePe ki official website se APK download karen (Android ke liye).",
-      "bot_replies": [
-        "Bilkul! Smart Wallet se directly PhonePe download nahin hota, lekin aap Google Play Store se PhonePe app install kar sakte ho. 😊",
-        "Aapko PhonePe download karne ke liye Play Store ya App Store jaa kar app install karna hoga. Smart Wallet se direct download option nahi hai. 🚀"
+        "Babu iske liye aap seedha official app customer support @smartwallet006 se contact kar lo, wahan poori madad mil jayegi ❤️"
       ]
     }
   ],
   "image_rules": [
     {
       "id": "img_frozen",
-      "keywords": [
-        "frozen",
-        "freezed",
-        "suspended",
-        "blocked",
-        "account freeze"
-      ],
+      "keywords": ["frozen", "freezed", "suspended", "blocked", "account freeze"],
       "replies": [
-        "Screenshot dekh kar lag raha hai ID Freeze issue hai! Seedha @smartwallet006 par ye screenshot + apni ID bhejo aur likho: 'ID FREEZED PLEASE UNFREEZE' ✅",
-        "Bhai screenshot me account frozen/blocked dikh raha hai — turant @smartwallet006 par apni ID aur ye image bhej kar 'ID FREEZED PLEASE UNFREEZE' likh do!"
+        "Screenshot me account freeze dikh raha hai babu — agar bina galti ke freeze hua hai toh @smartwallet006 par ID + image bhej kar appeal karo ('ID FREEZED PLEASE UNFREEZE') ❤️"
       ]
     },
     {
       "id": "img_lien",
-      "keywords": [
-        "lien",
-        "hold",
-        "cyber",
-        "acknowledgement",
-        "freeze amount",
-        "debit freeze"
-      ],
+      "keywords": ["lien", "acknowledgement", "cyber", "debit freeze"],
       "replies": [
-        "Screenshot me Bank Lien / Hold ka case lag raha hai! Apna Acknowledgement Number aur saare proofs @smartwallet006 par bhejo aur poora issue English me explain kar do — aaj support active hai.",
-        "Bhai ye Lien / Hold wala screenshot hai — saare proofs + Acknowledgement Number @smartwallet006 par bhej kar English me samjhao, wahan help mil jayegi!"
+        "Screenshot me Lien case dikh raha hai babu — bank se Acknowledgement Number laakar Bank proofs + Complaint letter scan karke @smartwallet006 ko proper format me bhej do ❤️"
+      ]
+    },
+    {
+      "id": "img_hold",
+      "keywords": ["hold", "on hold", "amount hold"],
+      "replies": [
+        "Bank hold dikh raha hai babu — aap apni Bank branch visit karke hold hatwa sakte ho ❤️"
       ]
     },
     {
       "id": "img_order_pending",
-      "keywords": [
-        "locked order",
-        "pay to bank",
-        "ifsc",
-        "utr",
-        "paid",
-        "time out",
-        "order",
-        "pending"
-      ],
+      "keywords": ["locked order", "pay to bank", "ifsc", "utr", "paid", "time out", "order", "pending"],
       "replies": [
-        "Order screenshot dekh kar bol rahi hoon: agar payment kiye 6 min ho gaye toh pehle Yellow 'Locked Order' button dabao -> phir 'Paid' par tap karo -> aur UPI Online rakho! Cancel mat dabana. Na ho toh @smartwallet006 par bhejo.",
-        "Screenshot me order/payment detail dikh rahi hai — dubara pay bilkul mat karna! 'Locked Order' -> 'Paid' tap karo aur UPI Online rakho. Help ke liye @smartwallet006 par contact karo."
+        "Order screenshot me pehle Order Lock karo -> Phone Restart karo -> dubara try karo! Phir bhi na ho toh @smartwallet006 ko proper format me bhej do, success ho jayega ❤️"
       ]
     },
     {
       "id": "img_withdraw_success",
-      "keywords": [
-        "withdraw",
-        "success",
-        "completed",
-        "credited",
-        "received",
-        "settled"
-      ],
+      "keywords": ["withdraw", "success", "completed", "credited", "received", "settled"],
       "replies": [
-        "Bawal bhai! Payment success dekh ke maza aa gaya 🔥 Aise hi official rules follow karke kamate raho!",
-        "Congo dost! Withdraw success screenshot ekdum mast hai 🎉 Keep earning!"
+        "Bawal babu! Payment success dekh ke maza aa gaya 🔥 (Agar history me success dikh raha hai par bank me nahi aaya toh Bank Statement + proofs ke saath @smartwallet006 par English me explain karo ❤️)"
       ]
     },
     {
       "id": "img_withdraw_progress",
-      "keywords": [
-        "withdraw",
-        "in progress",
-        "processing",
-        "boost",
-        "total withdraw"
-      ],
+      "keywords": ["withdraw", "in progress", "processing", "boost", "total withdraw", "offline pause"],
       "replies": [
-        "Screenshot me withdrawal processing/in progress dikh raha hai — agar boosting par hai toh app open rakho! Agar atak gaya hai toh Phone Restart -> SW Cache & Clear Data karke app open rakho.",
-        "Withdraw screenshot check kiya bhai: agar progress me nahi ja raha toh Smart Wallet ka Cache aur Data clear karke phone restart karo aur app open chhod do!"
+        "Withdraw screenshot dikh raha hai babu — agar Offline Pause hai toh tool relink karo! Agar processing me hai toh Primary Bank / bank limit check karo, aur round figure (1000-1020 / 2000-2020) rakh kar SW app open rakho aur Fast Withdraw tap karte raho ❤️"
       ]
     }
   ],
   "group_rules": [
     "Group me sirf Text aur Images allowed hain (Video/GIF/Stickers/Voice/Documents mana hain).",
-    "Kisi bhi tarah ka Link, Forwarded message, Phone number ya @mention share karna mana hai.",
-    "Chat me 'dm', 'bio', 'msg me' likhne par bot turant 1 ghante ke liye Mute kar dega.",
-    "App/Order/ID Freeze/Lien help ke liye sirf @smartwallet006 aur Group/Team help ke liye @Elite_OwnerBot use karein."
+    "Kisi bhi tarah ka Link, Forwarded message, Phone number ya @mention (except @smartwallet006) share karna mana hai.",
+    "SW me integrated UPI se personal transactions na karein aur Pocket UPI / UPI Lite use na karein.",
+    "App/Order/ID Freeze/Lien help ke liye sirf @smartwallet006 par contact karein."
   ]
 }
